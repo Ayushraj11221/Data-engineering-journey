@@ -37,7 +37,7 @@ elif choice==8:
     else:
         print("both values are equal")
 else :
-    print("wrong choice try again")
+ print(f"the course is    :{course}")
 
 
 
