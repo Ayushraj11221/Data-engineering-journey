@@ -1,0 +1,23 @@
+#====practicing more list methods====
+numbers=[7,2,9,1,5]
+print(numbers[:])
+numbers.sort()
+print(numbers[:])
+numbers.reverse()
+print(numbers[:])
+numbers2=[7,3,9,3,1]
+print(numbers2[:])
+print(numbers2.count(3))
+numbers2.insert(2,5)
+print(numbers2[:])
+numbers2.remove(3)
+print(numbers2[:])
+numbers2.sort()
+print(numbers2[:])
+numbers2.reverse()
+print(numbers2[:])
+backup=(numbers2.copy())
+print(backup[:])
+backup.append(100)
+print(numbers2[:])
+print(backup[:])
