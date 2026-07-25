@@ -19,13 +19,6 @@ while True:
         for key,value in employee.items():
             print(key,value,sep=":")
     elif choice==2:
-        for key in employee.keys():
-            print(key)
-    elif choice==3:
-        for value in employee.values():
-            print(value)
-    elif choice==4:
-        field=input("Enter the field you want to search: ")
         print(f"The result to your requested field ({field}) is: ",employee.get(field,"field not found"))
     elif choice==5:
         hike=int(input("Enter the salary hike percentage: "))
