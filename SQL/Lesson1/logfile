@@ -1,0 +1,61 @@
+2026-08-05 12:51:56.405 IST [17185] LOG:  starting PostgreSQL 18.2 on aarch64-unknown-linux-android, compiled by Android (13989888, +pgo, +bolt, +lto, +mlgo, based on r563880c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349), 64-bit
+2026-08-05 12:51:56.407 IST [17185] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-08-05 12:51:56.409 IST [17185] LOG:  listening on Unix socket "/data/data/com.termux/files/usr/tmp/.s.PGSQL.5432"
+2026-08-05 12:51:56.422 IST [17194] LOG:  database system was shut down at 2026-08-05 12:51:54 IST
+2026-08-05 12:51:56.427 IST [17185] LOG:  database system is ready to accept connections
+2026-08-05 12:54:26.719 IST [17192] LOG:  checkpoint starting: immediate force wait
+2026-08-05 12:54:26.743 IST [17192] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.003 s, total=0.025 s; sync files=3, longest=0.002 s, average=0.001 s; distance=1 kB, estimate=1 kB; lsn=0/1BF7CD0, redo lsn=0/1BF7C78
+2026-08-05 12:54:34.243 IST [19836] FATAL:  database "college" does not exist
+2026-08-05 12:55:22.091 IST [17192] LOG:  checkpoint starting: immediate force wait
+2026-08-05 12:55:22.125 IST [17192] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.003 s, sync=0.002 s, total=0.034 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4369 kB, estimate=4369 kB; lsn=0/203C498, redo lsn=0/203C440
+2026-08-05 13:00:22.129 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 13:00:22.264 IST [17192] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.005 s, total=0.136 s; sync files=2, longest=0.004 s, average=0.003 s; distance=1 kB, estimate=3933 kB; lsn=0/203C9D8, redo lsn=0/203C980
+2026-08-05 13:07:49.669 IST [29352] ERROR:  database "college" already exists
+2026-08-05 13:07:49.669 IST [29352] STATEMENT:  CREATE DATABASE college;
+2026-08-05 13:07:49.670 IST [29352] ERROR:  cannot drop the currently open database
+2026-08-05 13:07:49.670 IST [29352] STATEMENT:  DROP DATABASE college;
+2026-08-05 13:10:22.373 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 13:11:58.996 IST [17192] LOG:  checkpoint complete: wrote 952 buffers (5.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=96.529 s, sync=0.065 s, total=96.624 s; sync files=302, longest=0.004 s, average=0.001 s; distance=4369 kB, estimate=4369 kB; lsn=0/2481060, redo lsn=0/2480FD0
+2026-08-05 13:36:08.074 IST [29352] ERROR:  syntax error at or near "cd" at character 1
+2026-08-05 13:36:08.074 IST [29352] STATEMENT:  cd ..;
+2026-08-05 13:36:19.799 IST [29352] ERROR:  syntax error at or near "cd" at character 1
+2026-08-05 13:36:19.799 IST [29352] STATEMENT:  cd ..
+	;
+2026-08-05 13:44:33.798 IST [29619] ERROR:  relation "students" already exists
+2026-08-05 13:44:33.798 IST [29619] STATEMENT:  CREATE TABLE Students(
+	    Id INT,
+	    Name TEXT,
+	    Course TEXT
+	);
+2026-08-05 13:45:23.382 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 13:45:26.322 IST [17192] LOG:  checkpoint complete: wrote 28 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.897 s, sync=0.019 s, total=2.941 s; sync files=27, longest=0.004 s, average=0.001 s; distance=134 kB, estimate=3946 kB; lsn=0/24AE698, redo lsn=0/24A2B70
+2026-08-05 13:48:23.261 IST [29619] ERROR:  relation "students" already exists
+2026-08-05 13:48:23.261 IST [29619] STATEMENT:  CREATE TABLE Students(
+	    Id INT,
+	    Name TEXT,
+	    Course TEXT
+	    );
+2026-08-05 13:50:23.424 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 13:50:26.092 IST [17192] LOG:  checkpoint complete: wrote 26 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.632 s, sync=0.012 s, total=2.668 s; sync files=21, longest=0.002 s, average=0.001 s; distance=152 kB, estimate=3566 kB; lsn=0/24C8D30, redo lsn=0/24C8CD8
+2026-08-05 13:54:20.701 IST [29619] ERROR:  syntax error at or near "INSERT" at character 49
+2026-08-05 13:54:20.701 IST [29619] STATEMENT:  INSERT INTO students
+	VALUES (100,'Ayush','BCA')
+	INSERT INTO students
+	VALUES (101,'Rahul','BCA')
+2026-08-05 13:55:23.186 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 13:55:23.314 IST [17192] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.105 s, sync=0.005 s, total=0.128 s; sync files=2, longest=0.004 s, average=0.003 s; distance=0 kB, estimate=3210 kB; lsn=0/24C8FB0, redo lsn=0/24C8F58
+2026-08-05 13:55:36.915 IST [29619] ERROR:  syntax error at or near "*" at character 13
+2026-08-05 13:55:36.915 IST [29619] STATEMENT:  select from * students;
+2026-08-05 13:56:13.804 IST [29619] ERROR:  syntax error at or near "table" at character 13
+2026-08-05 13:56:13.804 IST [29619] STATEMENT:  select from table * students;
+2026-08-05 13:56:34.351 IST [29619] ERROR:  syntax error at or near "*" at character 13
+2026-08-05 13:56:34.351 IST [29619] STATEMENT:  select from * students;
+2026-08-05 14:00:23.399 IST [17192] LOG:  checkpoint starting: time
+2026-08-05 14:00:23.527 IST [17192] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.107 s, sync=0.003 s, total=0.131 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=2889 kB; lsn=0/24C92D8, redo lsn=0/24C9280
+2026-08-05 14:15:29.280 IST [17185] LOG:  received fast shutdown request
+2026-08-05 14:15:29.282 IST [17185] LOG:  aborting any active transactions
+2026-08-05 14:15:29.294 IST [17185] LOG:  background worker "logical replication launcher" (PID 17197) exited with exit code 1
+2026-08-05 14:15:29.295 IST [17192] LOG:  shutting down
+2026-08-05 14:15:29.302 IST [17192] LOG:  checkpoint starting: shutdown immediate
+2026-08-05 14:15:29.335 IST [17192] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.001 s, total=0.040 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=2600 kB; lsn=0/24C9388, redo lsn=0/24C9388
+2026-08-05 14:15:29.366 IST [17185] LOG:  database system is shut down
