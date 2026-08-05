@@ -1,0 +1,21 @@
+2026-08-05 10:26:52.566 IST [29998] LOG:  starting PostgreSQL 18.2 on aarch64-unknown-linux-android, compiled by Android (13989888, +pgo, +bolt, +lto, +mlgo, based on r563880c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349), 64-bit
+2026-08-05 10:26:52.571 IST [29998] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-08-05 10:26:52.574 IST [29998] LOG:  listening on Unix socket "/data/data/com.termux/files/usr/tmp/.s.PGSQL.5432"
+2026-08-05 10:26:52.587 IST [30008] LOG:  database system was shut down at 2026-08-05 10:12:50 IST
+2026-08-05 10:26:52.600 IST [29998] LOG:  database system is ready to accept connections
+2026-08-05 10:30:47.224 IST [3625] FATAL:  database "u0_a417" does not exist
+2026-08-05 10:31:52.673 IST [30006] LOG:  checkpoint starting: time
+2026-08-05 10:31:56.962 IST [30006] LOG:  checkpoint complete: wrote 42 buffers (0.3%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.252 s, sync=0.010 s, total=4.289 s; sync files=11, longest=0.003 s, average=0.001 s; distance=317 kB, estimate=317 kB; lsn=0/17B3128, redo lsn=0/17B30D0
+2026-08-05 10:40:53.101 IST [8005] ERROR:  syntax error at or near "'Message'" at character 29
+2026-08-05 10:40:53.101 IST [8005] STATEMENT:  SELECT 'First SQL query' as 'Message';
+2026-08-05 10:53:50.253 IST [9243] LOG:  invalid length of startup packet
+2026-08-05 11:01:41.455 IST [17565] LOG:  invalid length of startup packet
+2026-08-05 11:06:53.218 IST [30006] LOG:  checkpoint starting: time
+2026-08-05 11:08:31.064 IST [30006] LOG:  checkpoint complete: wrote 952 buffers (5.8%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=97.736 s, sync=0.055 s, total=97.846 s; sync files=302, longest=0.003 s, average=0.001 s; distance=4369 kB, estimate=4369 kB; lsn=0/1BF7648, redo lsn=0/1BF75B8
+2026-08-05 11:12:02.040 IST [27228] ERROR:  syntax error at or near "cd" at character 1
+2026-08-05 11:12:02.040 IST [27228] STATEMENT:  cd ..
+	git status
+	;
+2026-08-05 11:12:34.345 IST [27228] ERROR:  syntax error at or near "git" at character 1
+2026-08-05 11:12:34.345 IST [27228] STATEMENT:  git status
+	;
