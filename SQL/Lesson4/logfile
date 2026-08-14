@@ -102,3 +102,226 @@
 2026-08-14 16:06:28.533 IST [17220] LOG:  checkpoint complete: wrote 8 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.824 s, sync=0.008 s, total=0.872 s; sync files=9, longest=0.003 s, average=0.001 s; distance=23 kB, estimate=147 kB; lsn=0/256D208, redo lsn=0/256D178
 2026-08-14 16:16:27.655 IST [17220] LOG:  checkpoint starting: time
 2026-08-14 16:16:28.305 IST [17220] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.610 s, sync=0.009 s, total=0.651 s; sync files=7, longest=0.004 s, average=0.002 s; distance=23 kB, estimate=135 kB; lsn=0/2572FD8, redo lsn=0/2572F80
+2026-08-14 16:41:27.692 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 16:41:27.835 IST [17220] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.107 s, sync=0.005 s, total=0.145 s; sync files=2, longest=0.004 s, average=0.003 s; distance=0 kB, estimate=121 kB; lsn=0/2573390, redo lsn=0/2573338
+2026-08-14 17:00:47.951 IST [21255] ERROR:  syntax error at or near "SELECT" at character 22
+2026-08-14 17:00:47.951 IST [21255] STATEMENT:  ALTER TABLE students
+	SELECT * FROM students_unique;
+2026-08-14 17:01:30.138 IST [21255] ERROR:  relation "students_unique" does not exist at character 15
+2026-08-14 17:01:30.138 IST [21255] STATEMENT:  SELECT * FROM students_unique;
+2026-08-14 17:02:02.714 IST [21255] ERROR:  syntax error at or near "UNIUQE" at character 98
+2026-08-14 17:02:02.714 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT UNIUQE,
+	    course TEXT
+	)
+	INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','BCA')
+	VALUES('Arpita','BBA')
+	VALUES('Amethi Kumari','B.tech')
+	VALUES('Abdul Ali','B.tech')
+	VALUES('Samay rajput','MCA')
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:02:02.715 IST [21255] ERROR:  relation "students_unique" does not exist at character 13
+2026-08-14 17:02:02.715 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:02:51.155 IST [21255] ERROR:  syntax error at or near "INSERT" at character 124
+2026-08-14 17:02:51.155 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT UNIQUE,
+	    course TEXT
+	)
+	INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','BCA')
+	VALUES('Arpita','BBA')
+	VALUES('Amethi Kumari','B.tech')
+	VALUES('Abdul Ali','B.tech')
+	VALUES('Samay rajput','MCA')
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:02:51.156 IST [21255] ERROR:  relation "students_unique" does not exist at character 13
+2026-08-14 17:02:51.156 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:04:35.798 IST [21255] ERROR:  syntax error at or near "INSERT" at character 124
+2026-08-14 17:04:35.798 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT UNIQUE,
+	    course TEXT
+	)
+	INSERT INTO students_unique(name,course),
+	VALUES('Ayush Raj','BCA'),
+	VALUES('Arpita','BBA'),
+	VALUES('Amethi Kumari','B.tech'),
+	VALUES('Abdul Ali','B.tech'),
+	VALUES('Samay rajput','MCA'),
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:04:35.799 IST [21255] ERROR:  relation "students_unique" does not exist at character 13
+2026-08-14 17:04:35.799 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:04:49.120 IST [21255] ERROR:  syntax error at or near "INSERT" at character 124
+2026-08-14 17:04:49.120 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT UNIQUE,
+	    course TEXT
+	)
+	INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','BCA'),
+	VALUES('Arpita','BBA'),
+	VALUES('Amethi Kumari','B.tech'),
+	VALUES('Abdul Ali','B.tech'),
+	VALUES('Samay rajput','MCA'),
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:04:49.122 IST [21255] ERROR:  relation "students_unique" does not exist at character 13
+2026-08-14 17:04:49.122 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:04:58.654 IST [21255] ERROR:  syntax error at or near "INSERT" at character 124
+2026-08-14 17:04:58.654 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT UNIQUE,
+	    course TEXT
+	)
+	INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','BCA'),
+	VALUES('Arpita','BBA'),
+	VALUES('Amethi Kumari','B.tech'),
+	VALUES('Abdul Ali','B.tech'),
+	VALUES('Samay rajput','MCA'),
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:04:58.655 IST [21255] ERROR:  relation "students_unique" does not exist at character 13
+2026-08-14 17:04:58.655 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:05:15.723 IST [21255] ERROR:  syntax error at or near "VALUES" at character 69
+2026-08-14 17:05:15.723 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','BCA'),
+	VALUES('Arpita','BBA'),
+	VALUES('Amethi Kumari','B.tech'),
+	VALUES('Abdul Ali','B.tech'),
+	VALUES('Samay rajput','MCA'),
+	VALUES('Ravi Raina','MBA');
+2026-08-14 17:06:28.227 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 17:06:29.313 IST [21255] ERROR:  duplicate key value violates unique constraint "students_unique_name_key"
+2026-08-14 17:06:29.313 IST [21255] DETAIL:  Key (name)=(Ayush Raj) already exists.
+2026-08-14 17:06:29.313 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj','B.com')
+2026-08-14 17:06:31.601 IST [17220] LOG:  checkpoint complete: wrote 32 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.314 s, sync=0.029 s, total=3.375 s; sync files=39, longest=0.005 s, average=0.001 s; distance=178 kB, estimate=178 kB; lsn=0/25C82D8, redo lsn=0/259FB88
+2026-08-14 17:20:33.112 IST [21255] ERROR:  relation "students_unique" already exists
+2026-08-14 17:20:33.112 IST [21255] STATEMENT:  CREATE TABLE students_unique(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT NOT NULL
+	);
+2026-08-14 17:20:33.120 IST [21255] ERROR:  duplicate key value violates unique constraint "students_unique_name_key"
+2026-08-14 17:20:33.120 IST [21255] DETAIL:  Key (name)=(Ayush Raj) already exists.
+2026-08-14 17:20:33.120 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES
+	('Ayush Raj','BCA');
+2026-08-14 17:20:33.121 IST [21255] ERROR:  duplicate key value violates unique constraint "students_unique_name_key"
+2026-08-14 17:20:33.121 IST [21255] DETAIL:  Key (name)=(Ayush Raj) already exists.
+2026-08-14 17:20:33.121 IST [21255] STATEMENT:  INSERT INTO students_unique(name,course)
+	VALUES('Ayush Raj',NULL)
+2026-08-14 17:21:28.836 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 17:21:31.345 IST [17220] LOG:  checkpoint complete: wrote 24 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.471 s, sync=0.011 s, total=2.510 s; sync files=22, longest=0.003 s, average=0.001 s; distance=165 kB, estimate=176 kB; lsn=0/25C9390, redo lsn=0/25C9338
+2026-08-14 17:21:41.297 IST [21255] ERROR:  null value in column "course" of relation "students_not_null" violates not-null constraint
+2026-08-14 17:21:41.297 IST [21255] DETAIL:  Failing row contains (2, Ayush Raj, null).
+2026-08-14 17:21:41.297 IST [21255] STATEMENT:  INSERT INTO students_not_null(name,course)
+	VALUES('Ayush Raj',NULL)
+2026-08-14 17:26:28.448 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 17:26:33.571 IST [17220] LOG:  checkpoint complete: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.081 s, sync=0.025 s, total=5.124 s; sync files=41, longest=0.006 s, average=0.001 s; distance=200 kB, estimate=200 kB; lsn=0/25FB448, redo lsn=0/25FB3F0
+2026-08-14 17:28:05.369 IST [21255] ERROR:  INSERT has more target columns than expressions at character 31
+2026-08-14 17:28:05.369 IST [21255] STATEMENT:  INSERT INTO bca_students(name,course)
+	VALUES('Rahul');
+2026-08-14 17:28:28.619 IST [21255] ERROR:  INSERT has more target columns than expressions at character 31
+2026-08-14 17:28:28.619 IST [21255] STATEMENT:  INSERT INTO bca_students(name,course)
+	VALUES('Rahul');
+2026-08-14 17:31:28.662 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 17:31:29.115 IST [17220] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.413 s, sync=0.008 s, total=0.454 s; sync files=5, longest=0.004 s, average=0.002 s; distance=4 kB, estimate=180 kB; lsn=0/25FC840, redo lsn=0/25FC7E8
+2026-08-14 17:45:55.477 IST [32077] ERROR:  relation "student_details" does not exist at character 15
+2026-08-14 17:45:55.477 IST [32077] STATEMENT:  SELECT * FROM student_details;
+2026-08-14 17:47:49.053 IST [32077] ERROR:  syntax error at or near ">" at character 135
+2026-08-14 17:47:49.053 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT CHECK > = 18
+	);
+2026-08-14 17:48:09.233 IST [32077] ERROR:  syntax error at or near ">=" at character 135
+2026-08-14 17:48:09.233 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT CHECK >= 18
+	);
+2026-08-14 17:48:34.748 IST [32077] ERROR:  syntax error at or near "(" at character 129
+2026-08-14 17:48:34.748 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT (CHECK >= 18)
+	);
+2026-08-14 17:49:43.473 IST [32077] ERROR:  syntax error at or near "(" at character 129
+2026-08-14 17:49:43.473 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT (CHECK >= 18)
+	);
+2026-08-14 17:50:29.739 IST [32077] ERROR:  syntax error at or near "(" at character 129
+2026-08-14 17:50:29.739 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT (CHECK >= 18)
+	);
+2026-08-14 17:50:43.149 IST [32077] ERROR:  syntax error at or near "(" at character 129
+2026-08-14 17:50:43.149 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT (CHECK age >= 18)
+	);
+2026-08-14 17:52:22.102 IST [32077] ERROR:  column "couese" of relation "student_details" does not exist at character 34
+2026-08-14 17:52:22.102 IST [32077] STATEMENT:  INSERT INTO student_details(name,couese,age)
+	VALUES('Rahul','B.tech',15);
+2026-08-14 17:52:40.659 IST [32077] ERROR:  column "couese" of relation "student_details" does not exist at character 34
+2026-08-14 17:52:40.659 IST [32077] STATEMENT:  INSERT INTO student_details(name,couese,age)
+	VALUES('Rahul','B.tech',15);
+2026-08-14 17:52:47.970 IST [32077] ERROR:  new row for relation "student_details" violates check constraint "student_details_age_check"
+2026-08-14 17:52:47.970 IST [32077] DETAIL:  Failing row contains (3, Rahul, B.tech, 15).
+2026-08-14 17:52:47.970 IST [32077] STATEMENT:  INSERT INTO student_details(name,course,age)
+	VALUES('Rahul','B.tech',15);
+2026-08-14 17:53:22.610 IST [32077] ERROR:  relation "students_not_null" already exists
+2026-08-14 17:53:22.610 IST [32077] STATEMENT:  CREATE TABLE students_not_null(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT NOT NULL
+	);
+2026-08-14 17:53:22.623 IST [32077] ERROR:  syntax error at or near "CREATE" at character 79
+2026-08-14 17:53:22.623 IST [32077] STATEMENT:  INSERT INTO students_not_null(name,course)
+	VALUES('Ayush Raj',NULL)
+	--DEFAULT
+	CREATE TABLE bca_students(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT DEFAULT 'BCA'
+	);
+2026-08-14 17:53:22.629 IST [32077] ERROR:  relation "student_details" already exists
+2026-08-14 17:53:22.629 IST [32077] STATEMENT:  CREATE TABLE student_details(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT ,
+	    course TEXT,
+	    age INT CHECK (age >= 18)
+	);
+2026-08-14 17:53:22.633 IST [32077] ERROR:  new row for relation "student_details" violates check constraint "student_details_age_check"
+2026-08-14 17:53:22.633 IST [32077] DETAIL:  Failing row contains (6, Rahul, B.tech, 15).
+2026-08-14 17:53:22.633 IST [32077] STATEMENT:  INSERT INTO student_details(name,course,age)
+	VALUES('Rahul','B.tech',15);
+2026-08-14 17:56:28.587 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 17:56:33.533 IST [17220] LOG:  checkpoint complete: wrote 48 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.905 s, sync=0.020 s, total=4.949 s; sync files=41, longest=0.004 s, average=0.001 s; distance=210 kB, estimate=210 kB; lsn=0/2631138, redo lsn=0/26310E0
+2026-08-14 18:16:28.889 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 18:16:33.819 IST [17220] LOG:  checkpoint complete: wrote 48 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=4.881 s, sync=0.021 s, total=4.931 s; sync files=37, longest=0.002 s, average=0.001 s; distance=213 kB, estimate=213 kB; lsn=0/26665C8, redo lsn=0/2666538
+2026-08-14 18:17:48.212 IST [17209] LOG:  received fast shutdown request
+2026-08-14 18:17:48.213 IST [17209] LOG:  aborting any active transactions
+2026-08-14 18:17:48.235 IST [17209] LOG:  background worker "logical replication launcher" (PID 17228) exited with exit code 1
+2026-08-14 18:17:48.236 IST [17220] LOG:  shutting down
+2026-08-14 18:17:48.237 IST [17220] LOG:  checkpoint starting: shutdown immediate
+2026-08-14 18:17:48.258 IST [17220] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.022 s; sync files=1, longest=0.001 s, average=0.001 s; distance=6 kB, estimate=192 kB; lsn=0/2667DE0, redo lsn=0/2667DE0
+2026-08-14 18:17:48.285 IST [17209] LOG:  database system is shut down
