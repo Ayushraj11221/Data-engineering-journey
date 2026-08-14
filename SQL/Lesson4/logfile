@@ -1,0 +1,104 @@
+2026-08-14 14:20:12.895 IST [621] FATAL:  lock file "postmaster.pid" already exists
+2026-08-14 14:20:12.895 IST [621] HINT:  Is another postmaster (PID 25794) running in data directory "/data/data/com.termux/files/home/postgres"?
+2026-08-14 14:20:51.091 IST [1062] LOG:  starting PostgreSQL 18.2 on aarch64-unknown-linux-android, compiled by Android (13989888, +pgo, +bolt, +lto, +mlgo, based on r563880c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349), 64-bit
+2026-08-14 14:20:51.092 IST [1062] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-08-14 14:20:51.097 IST [1062] LOG:  listening on Unix socket "/data/data/com.termux/files/usr/tmp/.s.PGSQL.5432"
+2026-08-14 14:20:51.143 IST [1087] LOG:  database system was shut down at 2026-08-14 14:20:47 IST
+2026-08-14 14:20:51.151 IST [1062] LOG:  database system is ready to accept connections
+2026-08-14 14:21:57.309 IST [2662] FATAL:  database "u0_a417" does not exist
+2026-08-14 14:25:51.242 IST [1077] LOG:  checkpoint starting: time
+2026-08-14 14:25:54.339 IST [1077] LOG:  checkpoint complete: wrote 30 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.047 s, sync=0.024 s, total=3.097 s; sync files=32, longest=0.004 s, average=0.001 s; distance=142 kB, estimate=142 kB; lsn=0/24F1950, redo lsn=0/24F18C0
+2026-08-14 14:27:33.739 IST [1062] LOG:  received fast shutdown request
+2026-08-14 14:27:33.745 IST [1062] LOG:  aborting any active transactions
+2026-08-14 14:27:33.767 IST [1062] LOG:  background worker "logical replication launcher" (PID 1127) exited with exit code 1
+2026-08-14 14:27:33.769 IST [1077] LOG:  shutting down
+2026-08-14 14:27:33.773 IST [1077] LOG:  checkpoint starting: shutdown immediate
+2026-08-14 14:27:33.815 IST [1077] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.009 s, sync=0.001 s, total=0.046 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=128 kB; lsn=0/24F1A00, redo lsn=0/24F1A00
+2026-08-14 14:27:33.843 IST [1062] LOG:  database system is shut down
+2026-08-14 14:27:40.370 IST [17209] LOG:  starting PostgreSQL 18.2 on aarch64-unknown-linux-android, compiled by Android (13989888, +pgo, +bolt, +lto, +mlgo, based on r563880c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349), 64-bit
+2026-08-14 14:27:40.372 IST [17209] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-08-14 14:27:40.374 IST [17209] LOG:  listening on Unix socket "/data/data/com.termux/files/usr/tmp/.s.PGSQL.5432"
+2026-08-14 14:27:40.386 IST [17223] LOG:  database system was shut down at 2026-08-14 14:27:33 IST
+2026-08-14 14:27:40.395 IST [17209] LOG:  database system is ready to accept connections
+2026-08-14 14:28:47.920 IST [17493] ERROR:  syntax error at or near "students_pk" at character 6
+2026-08-14 14:28:47.920 IST [17493] STATEMENT:  DROP students_pk;
+2026-08-14 14:29:12.252 IST [17493] ERROR:  syntax error at or near "students_pk" at character 6
+2026-08-14 14:29:12.252 IST [17493] STATEMENT:  DROP students_pk FROM college;
+2026-08-14 14:32:40.419 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 14:32:41.157 IST [17220] LOG:  checkpoint complete: wrote 7 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.714 s, sync=0.005 s, total=0.739 s; sync files=8, longest=0.003 s, average=0.001 s; distance=43 kB, estimate=43 kB; lsn=0/24FC6E8, redo lsn=0/24FC690
+2026-08-14 14:32:46.073 IST [17493] ERROR:  syntax error at or near "INSERT" at character 121
+2026-08-14 14:32:46.073 IST [17493] STATEMENT:  CREATE TABLE students_pk(
+	    id INT PRIMARY KEY,
+	    name TEXT,
+	    course TEXT
+	)
+	--This will add rows with unique IDs
+	INSERT INTO students_pk
+	VALUES (100, 'Ayush', 'BCA');
+2026-08-14 14:32:46.074 IST [17493] ERROR:  relation "students_pk" does not exist at character 13
+2026-08-14 14:32:46.074 IST [17493] STATEMENT:  INSERT INTO students_pk
+	VALUES (101, 'Rahul', 'BCA');
+2026-08-14 14:32:46.075 IST [17493] ERROR:  relation "students_pk" does not exist at character 13
+2026-08-14 14:32:46.075 IST [17493] STATEMENT:  INSERT INTO students_pk
+	VALUES (100, 'Ravi', 'BCA');
+2026-08-14 14:35:10.168 IST [17493] ERROR:  duplicate key value violates unique constraint "students_pk_pkey"
+2026-08-14 14:35:10.168 IST [17493] DETAIL:  Key (id)=(100) already exists.
+2026-08-14 14:35:10.168 IST [17493] STATEMENT:  INSERT INTO students_pk
+	VALUES (100, 'Ravi', 'BCA');
+2026-08-14 14:37:40.257 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 14:37:44.179 IST [17220] LOG:  checkpoint complete: wrote 35 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.734 s, sync=0.135 s, total=3.923 s; sync files=30, longest=0.028 s, average=0.005 s; distance=180 kB, estimate=180 kB; lsn=0/25297F0, redo lsn=0/2529798
+2026-08-14 14:43:07.384 IST [16702] ERROR:  relation "students_pk" already exists
+2026-08-14 14:43:07.384 IST [16702] STATEMENT:  CREATE TABLE students_pk(
+	    id INT PRIMARY KEY,
+	    name TEXT,
+	    course TEXT
+	);
+2026-08-14 14:43:07.393 IST [16702] ERROR:  duplicate key value violates unique constraint "students_pk_pkey"
+2026-08-14 14:43:07.393 IST [16702] DETAIL:  Key (id)=(100) already exists.
+2026-08-14 14:43:07.393 IST [16702] STATEMENT:  INSERT INTO students_pk
+	VALUES (100, 'Ayush', 'BCA');
+2026-08-14 14:43:07.394 IST [16702] ERROR:  duplicate key value violates unique constraint "students_pk_pkey"
+2026-08-14 14:43:07.394 IST [16702] DETAIL:  Key (id)=(101) already exists.
+2026-08-14 14:43:07.394 IST [16702] STATEMENT:  INSERT INTO students_pk
+	VALUES (101, 'Rahul', 'BCA');
+2026-08-14 14:43:07.397 IST [16702] ERROR:  duplicate key value violates unique constraint "students_pk_pkey"
+2026-08-14 14:43:07.397 IST [16702] DETAIL:  Key (id)=(100) already exists.
+2026-08-14 14:43:07.397 IST [16702] STATEMENT:  INSERT INTO students_pk
+	VALUES (100, 'Ravi', 'BCA');
+2026-08-14 14:43:07.398 IST [16702] ERROR:  null value in column "id" of relation "students_pk" violates not-null constraint
+2026-08-14 14:43:07.398 IST [16702] DETAIL:  Failing row contains (null, Ravi, BCA).
+2026-08-14 14:43:07.398 IST [16702] STATEMENT:  INSERT INTO students_pk
+	VALUES (NULL, 'Ravi', 'BCA');
+2026-08-14 14:47:40.365 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 14:47:40.488 IST [17220] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.104 s, sync=0.004 s, total=0.124 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=162 kB; lsn=0/2529B38, redo lsn=0/2529AE0
+2026-08-14 15:12:34.109 IST [16702] ERROR:  invalid input syntax for type integer: "Ayush Raj" at character 34
+2026-08-14 15:12:34.109 IST [16702] STATEMENT:  INSERT INTO auto_students
+	VALUES('Ayush Raj','BCA');
+2026-08-14 15:12:34.110 IST [16702] ERROR:  invalid input syntax for type integer: "R.Rajkumar" at character 34
+2026-08-14 15:12:34.110 IST [16702] STATEMENT:  INSERT INTO auto_students
+	VALUES('R.Rajkumar','BCA');
+2026-08-14 15:12:40.972 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 15:12:44.622 IST [17220] LOG:  checkpoint complete: wrote 35 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.609 s, sync=0.023 s, total=3.652 s; sync files=33, longest=0.004 s, average=0.001 s; distance=171 kB, estimate=171 kB; lsn=0/2556070, redo lsn=0/2554810
+2026-08-14 15:14:40.371 IST [16702] ERROR:  relation "auto_students" already exists
+2026-08-14 15:14:40.371 IST [16702] STATEMENT:  CREATE TABLE auto_students(
+	    id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	    name TEXT,
+	    course TEXT
+	);
+2026-08-14 15:17:40.723 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 15:17:42.655 IST [17220] LOG:  checkpoint complete: wrote 18 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.881 s, sync=0.019 s, total=1.933 s; sync files=18, longest=0.004 s, average=0.002 s; distance=74 kB, estimate=161 kB; lsn=0/2567220, redo lsn=0/25671C8
+2026-08-14 15:30:19.834 IST [16702] ERROR:  syntax error at or near "START" at character 42
+2026-08-14 15:30:19.834 IST [16702] STATEMENT:  ALTER TABLE auto_students
+	ALTER IDENTITY
+	START WITH 3
+	;
+2026-08-14 16:03:23.856 IST [16702] ERROR:  syntax error at or near "id" at character 41
+2026-08-14 16:03:23.856 IST [16702] STATEMENT:  ALTER TABLE auto_students
+	ALTER COLOUMN id
+	RESTART WITH 9
+	SET INCREMENT BY 2
+	;
+2026-08-14 16:06:27.667 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 16:06:28.533 IST [17220] LOG:  checkpoint complete: wrote 8 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.824 s, sync=0.008 s, total=0.872 s; sync files=9, longest=0.003 s, average=0.001 s; distance=23 kB, estimate=147 kB; lsn=0/256D208, redo lsn=0/256D178
+2026-08-14 16:16:27.655 IST [17220] LOG:  checkpoint starting: time
+2026-08-14 16:16:28.305 IST [17220] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.610 s, sync=0.009 s, total=0.651 s; sync files=7, longest=0.004 s, average=0.002 s; distance=23 kB, estimate=135 kB; lsn=0/2572FD8, redo lsn=0/2572F80

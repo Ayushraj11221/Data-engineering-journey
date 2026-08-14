@@ -34,3 +34,10 @@
 2026-08-14 13:21:19.955 IST [25801] LOG:  checkpoint starting: time
 2026-08-14 13:21:20.119 IST [25801] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.107 s, sync=0.005 s, total=0.165 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/24CDCC0, redo lsn=0/24CDC68
 2026-08-14 13:22:29.717 IST [2990] FATAL:  database "amazon" does not exist
+2026-08-14 14:20:47.601 IST [25794] LOG:  received fast shutdown request
+2026-08-14 14:20:47.605 IST [25794] LOG:  aborting any active transactions
+2026-08-14 14:20:47.620 IST [25794] LOG:  background worker "logical replication launcher" (PID 25806) exited with exit code 1
+2026-08-14 14:20:47.628 IST [25801] LOG:  shutting down
+2026-08-14 14:20:47.631 IST [25801] LOG:  checkpoint starting: shutdown immediate
+2026-08-14 14:20:47.660 IST [25801] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.013 s, sync=0.001 s, total=0.031 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/24CDD70, redo lsn=0/24CDD70
+2026-08-14 14:20:47.690 IST [25794] LOG:  database system is shut down
