@@ -1,4 +1,5 @@
 #simple menu made to demonstrate the use of  Break,Continue,and Pass
+import sys
 print("======Data entry filter======")
 print()
 print("*Don't use spaces")
@@ -11,12 +12,13 @@ print()
 print("A. filter number")
 print("B. kill program at a specified position")
 choice=input("Enter your choice: ")
-if choice=="A":
+if choice.lower()=="a":
    num_filter=int(input("Enter the numbers you want to filter: "))
-elif choice=="B":
+elif choice.lower() =="b":
     num_filter=int(input("Enter the number you want to stop the program at: "))
 else:
     print("invalid choice")
+    sys.exit()
 num=orig_num
 num_filter2=num_filter
 sort=0
@@ -24,9 +26,10 @@ rev=0
 while(num!=0):
     rev=rev*10+(num%10)
     num//=10
+print(rev)
 num=rev
 num*=10
-if choice=="A":
+if choice.lower()=="a":
     if operation==1:
         while(num!=0):
             num//=10
@@ -54,7 +57,7 @@ if choice=="A":
                 continue 
             if num!=0:
                 print(num%10)       
-elif choice=="B":
+elif choice.lower()=="b":
     num=rev 
     if operation==1:
         while(num!=0):
@@ -69,7 +72,7 @@ elif choice=="B":
             print(num%10)
             num//=10    
 else:
-    if true:
+    if True:
         pass
 
     
