@@ -37,7 +37,28 @@ VALUES(12701,1,101,'ACTIVE'),
 (12705,4,103,'DROPPED')
 ON CONFLICT(enrollment_id) DO NOTHING;
 
-SELECT c.course_name,s.name,s.student_id,e.status FROM courses6 c 
+SELECT '==Table of active students===' AS MESSAGE;
+SELECT c.course_name,s.name,s.student_id FROM courses6 c 
 LEFT JOIN s6_enrollments e ON c.course_id = e.course_id
 LEFT JOIN students6 s ON e.student_id = s.student_id
 WHERE status = 'ACTIVE';
+
+SELECT 'Table with all students and their status' AS info;
+SELECT c.course_name,s.name,s.student_id,e.status FROM courses6 c
+LEFT JOIN s6_enrollments e ON c.course_id = e.course_id
+LEFT JOIN students6 s ON e.student_id = s.student_id
+;
+
+SELECT 'Table with the count of students each course(ACTIVE)' AS info;
+SELECT c.course_name,count(s.student_id) FROM courses6 c
+LEFT JOIN s6_enrollments e ON c.course_id = e.course_id
+LEFT JOIN students6 s ON e.student_id = s.student_id
+AND status = 'ACTIVE'
+GROUP BY c.course_name; 
+
+SELECT 'Table with the count of Dropped students each course' AS info;
+SELECT c.course_name,count(s.student_id) FROM courses6 c
+LEFT JOIN s6_enrollments e ON c.course_id = e.course_id
+LEFT JOIN students6 s ON e.student_id = s.student_id
+WHERE STATUS = 'DROPPED'
+GROUP BY c.course_name;
